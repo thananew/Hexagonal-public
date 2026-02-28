@@ -25,5 +25,6 @@ describe('UserService', () => {
 
     // Restore the original implementation
     emailSenderSpy.mockRestore()
+    console.log('abc')
   })
 })
